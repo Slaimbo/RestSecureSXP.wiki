@@ -11,7 +11,7 @@ In order to make the communication between the frontend and the backend secure w
 
 ##Implemented Usage
 This is code can be found in rest.impl.JettyRestServer. It's the "start" method.
-More detail on the certificate generation [[here|CertificateGenerator]]
+More detail on the certificate generation [[here|CertificateGenerator]].
 
     //Create the Jetty server.
     server = new Server();
