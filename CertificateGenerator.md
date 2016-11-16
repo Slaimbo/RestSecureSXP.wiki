@@ -26,17 +26,12 @@ Here is an exemple of use :
 
 ### Different Usefull Methodes
 
-     /**
-	 * Get the keyPair used for the certificate.
-	 * @author Sébastien Pelletier
-	 */
-	public KeyPair getKeysPair() throws Exception;
+    
+	//Get the keyPair object used for the certificate.
+	KeyPair keypair = cert_gen.getKeysPair();
 
-	/**
-	 * Get the Keystore password
-	 * @author Sébastien Pelletier
-	 */
-	public String getKsPassword() throws Exception;
+	//Get the Keystore password (Used in the creation of Jetty connectors)
+	String ks_password = cert_gen.getKsPassword();
 	
 	/**
 	 * Set the configuration file. (containing certificate information).
