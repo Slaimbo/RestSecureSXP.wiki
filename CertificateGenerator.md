@@ -26,7 +26,7 @@ Here is an exemple of use :
     //Store the new certificate in the given keystore file.
     cert_gen.StoreInKeystore("keystore.jks");
 
-### Different Usefull Methodes
+### Different Usefull Methods
 
     
     //Get the keyPair object used for the certificate.
