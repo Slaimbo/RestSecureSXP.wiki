@@ -10,3 +10,10 @@ This API (crypt.api.certificate.CertificateGenerator) is use to create certifica
     serialnumber=0123456789  #Serial Number.
     signalgorithm=MD5WithRSA #Algorithm used for siging the certificate. (SHA256withRSA)
     domainname=localhost     #IP / domain name of the serveur.
+
+## Usage
+
+Here is an exemple of use : 
+    //Create ans instance which will use the given configuration file.
+    CertificateGEnerator cert_gen = X509V3Generator.getInstance("certConfig.conf");
+    test
