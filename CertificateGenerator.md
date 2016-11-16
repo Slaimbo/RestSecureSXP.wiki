@@ -50,6 +50,6 @@ Here is an exemple of use :
     //Generate one before if CreateCertificate() has never been callded.
     Certificate[] cert_chain = cert_gen.CreateChainCertificate();
 
-Store the created certificate in the specified file (keystore).
-public void StoreInKeystore(String file_name) throws Exception;
+    //Store the created certificate in the specified file (keystore).
+    cert_gen.StoreInKeystore("keystore.jsk");
     
