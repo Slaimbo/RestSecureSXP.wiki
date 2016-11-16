@@ -13,7 +13,14 @@ This API (crypt.api.certificate.CertificateGenerator) is use to create certifica
 
 ## Usage
 
-Here is an exemple of use : 
-    //Create ans instance which will use the given configuration file.
-    CertificateGEnerator cert_gen = X509V3Generator.getInstance("certConfig.conf");
-    test
+Here is an exemple of use :
+    
+    //Create an instance which will use the given configuration file.
+    CertificateGEnerator cert_gen = X509V3Generator.getInstance("certConfig.conf")
+
+    //Create a new certificate with new keypair.
+    cert_gen.CreateCertificate();
+
+    //Store the new certificate in the given keystore file.
+    cert_gen.StoreInKeystore("keystore.jks");
+    
