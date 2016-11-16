@@ -12,10 +12,14 @@ In order to make the communication between the frontend and the backend secure w
 ##Implemented Usage
 This is code can be found in rest.impl.JettyRestServer. It's the start method.
 
+    //Create the Jetty server.
     server = new Server();
 
+    //Create the certificate and keystore that will be used for
+    //the HTTPS connection. More details on this 
     this.cert_gen = X509V3Generator.getInstance("certConfig.conf");
     this.cert_gen.CreateCertificate();
+    //if you want to print the certificate.
     //System.out.println("ici : " + this.cert_gen.CreateChainCertificate()[0] );
     this.cert_gen.StoreInKeystore("keystore.jks");
 		
