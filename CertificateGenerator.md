@@ -1,5 +1,5 @@
 ##Summary
-This API (crypt.api.certificate.CertificateGenerator) is use to create certificate easly from a configuration file located in the working directory. There is a default configuration file create if there is not one already :
+This API (crypt.api.certificate.CertificateGenerator) is use to create certificate easly from a configuration file located in the working directory. There is a default configuration file created if there is not one already :
 
     # This configuration file contains values for the certificate
     # used by this application. The certificate will be stored in
@@ -10,6 +10,8 @@ This API (crypt.api.certificate.CertificateGenerator) is use to create certifica
     serialnumber=0123456789  #Serial Number.
     signalgorithm=MD5WithRSA #Algorithm used for siging the certificate. (SHA256withRSA)
     domainname=localhost     #IP / domain name of the serveur.
+
+**Note that ONE CertificateGenerator can only generate ONE certificate.**
 
 ## Usage
 
@@ -27,36 +29,25 @@ Here is an exemple of use :
 ### Different Usefull Methodes
 
     
-	//Get the keyPair object used for the certificate.
-	KeyPair keypair = cert_gen.getKeysPair();
+    //Get the keyPair object used for the certificate.
+    KeyPair keypair = cert_gen.getKeysPair();
 
-	//Get the Keystore password (Used in the creation of Jetty connectors)
-	String ks_password = cert_gen.getKsPassword();
-	
-	/**
-	 * Set the configuration file. (containing certificate information).
-	 * @param file Path to the configuration file.
-	 * @author Sébastien Pelletier
-	 */
-	public void setConfigFile(String file) throws Exception;
+    //Get the Keystore password (Used in the creation of Jetty connectors)
+    String ks_password = cert_gen.getKsPassword();
 
-	/**
-	 * Initalization of datas from file.
-	 * @author Sébastien Pelletier
-	 */
-	public void initDatas() throws Exception;
-	
-	/**
-	 * Create the certificate and keys for it.
-	 * @author Sébastien Pelletier
-	 */
-	public Certificate CreateCertificate() throws Exception;
+    //Set manualy the configuration file.
+    cert_gen.setConfigFile("file.conf");
 
-	/**
-	 * Create a certificate chain of one certificate.
-	 * @author Sébastien Pelletier
-	 */
-	public Certificate[] CreateChainCertificate() throws Exception;
+    //Initalization of data from file (must be used befor any creation).
+    cert_gen.initDatas();
+
+    //Create the certificate and keys for it. Return the new certificate.
+    //if an certificate ha already been created, it will return and not create
+    //a new one.
+    Certificate cert = cert_gen.CreateCertificate();
+
+Create a certificate chain of one certificate.
+public Certificate[] CreateChainCertificate() throws Exception;
 
 	/**
 	 * Store the created certificate in the specified file (keystore).
