@@ -1,5 +1,5 @@
 ##Summary
-This API (crypt.api.certificate.CertificateGenerator) is used to create certificate easly from a configuration file located in the working directory. There is a default configuration file created if there is not one already :
+This API (crypt.api.certificate.CertificateGenerator) is used to create certificate easly from a configuration file located in the working directory. There is a default configuration file creation if no file is found :
 
     # This configuration file contains values for the certificate
     # used by this application. The certificate will be stored in
