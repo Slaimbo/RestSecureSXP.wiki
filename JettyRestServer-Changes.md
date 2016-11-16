@@ -22,6 +22,7 @@ More detail on the certificate generation [[here|CertificateGenerator]].
     //System.out.println("ici : " + this.cert_gen.CreateChainCertificate()[0] );
     this.cert_gen.StoreInKeystore("keystore.jks");
 		
+    //Create and set the HTTPS connector to Jetty.
     createAndSetConnector(port, "https");
     server.setHandler(context);
 
