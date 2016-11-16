@@ -29,27 +29,31 @@ Here is an exemple of use :
 ### Different Usefull Methods
 
     
-    //Get the keyPair object used for the certificate.
+Get the keyPair object used for the certificate.
+
     KeyPair keypair = cert_gen.getKeysPair();
 
-    //Get the Keystore password (Used in the creation of Jetty connectors)
+Get the Keystore password (Used in the creation of Jetty connectors)
+
     String ks_password = cert_gen.getKsPassword();
 
-    //Set manualy the configuration file.
+Set manualy the configuration file.
+
     cert_gen.setConfigFile("file.conf");
 
-    //Initalization of data from file (must be used befor any creation).
+Initalization of data from file (must be used befor any creation).
+
     cert_gen.initDatas();
 
-    //Create the certificate and keys for it. Return the new certificate.
-    //if an certificate ha already been created, it will return and not create
-    //a new one.
+Create the certificate and keys for it. Return the new certificate. if an certificate ha already been created, it will return and not create a new one.
+
     Certificate cert = cert_gen.CreateCertificate();
 
-    //Create a certificate chain with one certificate.
-    //Generate one before if CreateCertificate() has never been callded.
+Create a certificate chain with one certificate. Generate one before if CreateCertificate() has never been called.
+
     Certificate[] cert_chain = cert_gen.CreateChainCertificate();
 
-    //Store the created certificate in the specified file (keystore).
+Store the created certificate in the specified file (keystore).
+
     cert_gen.StoreInKeystore("keystore.jsk");
     
