@@ -46,13 +46,10 @@ Here is an exemple of use :
     //a new one.
     Certificate cert = cert_gen.CreateCertificate();
 
-Create a certificate chain of one certificate.
-public Certificate[] CreateChainCertificate() throws Exception;
+    //Create a certificate chain with one certificate.
+    //Generate one before if CreateCertificate() has never been callded.
+    Certificate[] cert_chain = cert_gen.CreateChainCertificate();
 
-	/**
-	 * Store the created certificate in the specified file (keystore).
-	 * @param file_name The keystore file.
-	 * #Author Pelletier Sébastien
-	 */
-	public void StoreInKeystore(String file_name) throws Exception;
+Store the created certificate in the specified file (keystore).
+public void StoreInKeystore(String file_name) throws Exception;
     
