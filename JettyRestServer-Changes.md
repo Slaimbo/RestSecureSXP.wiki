@@ -10,13 +10,14 @@ In order to make the communication between the frontend and the backend secure w
     createAndSetConnector(8081, "https");
 
 ##Implemented Usage
-This is code can be found in rest.impl.JettyRestServer. It's the start method.
+This is code can be found in rest.impl.JettyRestServer. It's the "start" method.
+More detail on the certificate generation More details on this [[my internal link|internal-ref]]
 
     //Create the Jetty server.
     server = new Server();
 
     //Create the certificate and keystore that will be used for
-    //the HTTPS connection. More details on this 
+    //the HTTPS connection.
     this.cert_gen = X509V3Generator.getInstance("certConfig.conf");
     this.cert_gen.CreateCertificate();
     //if you want to print the certificate.
