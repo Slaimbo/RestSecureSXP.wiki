@@ -1,13 +1,11 @@
 #General
 In order to make the communication between the frontend and the backend secure we used the ability of Jetty to enable HTTPS connection.
 
-##New Methods
+##New Method
 
-    //Create and link the proper connector to
-    //the jetty serveur. protocol can be "https" or "http"
-    //to use secure or not secure communication.
-    //createAndSetConnector(int port, String protocol);
-    createAndSetConnector(8081, "https");
+A new method was created in order to handle easly the differents connector for the jetty serveur.
+The given protocol can be "https" or "http"to use secure or not secure communication.                                   
+`public void createAndSetConnector(int port, String protocol`
 
 ##Implemented Usage
 This is code can be found in rest.impl.JettyRestServer. It's the "start" method.
