@@ -1,2 +1,2 @@
 #General
-In order to make the communication between the frontend and the back end we have used the ability of Jetty enable HTTPS connection.
+In order to make the communication between the frontend and the backend we used the ability of Jetty to enable HTTPS connection.
