@@ -23,4 +23,50 @@ Here is an exemple of use :
 
     //Store the new certificate in the given keystore file.
     cert_gen.StoreInKeystore("keystore.jks");
+
+### Different Usefull Methodes
+
+     /**
+	 * Get the keyPair used for the certificate.
+	 * @author Sébastien Pelletier
+	 */
+	public KeyPair getKeysPair() throws Exception;
+
+	/**
+	 * Get the Keystore password
+	 * @author Sébastien Pelletier
+	 */
+	public String getKsPassword() throws Exception;
+	
+	/**
+	 * Set the configuration file. (containing certificate information).
+	 * @param file Path to the configuration file.
+	 * @author Sébastien Pelletier
+	 */
+	public void setConfigFile(String file) throws Exception;
+
+	/**
+	 * Initalization of datas from file.
+	 * @author Sébastien Pelletier
+	 */
+	public void initDatas() throws Exception;
+	
+	/**
+	 * Create the certificate and keys for it.
+	 * @author Sébastien Pelletier
+	 */
+	public Certificate CreateCertificate() throws Exception;
+
+	/**
+	 * Create a certificate chain of one certificate.
+	 * @author Sébastien Pelletier
+	 */
+	public Certificate[] CreateChainCertificate() throws Exception;
+
+	/**
+	 * Store the created certificate in the specified file (keystore).
+	 * @param file_name The keystore file.
+	 * #Author Pelletier Sébastien
+	 */
+	public void StoreInKeystore(String file_name) throws Exception;
     
