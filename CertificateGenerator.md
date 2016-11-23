@@ -38,7 +38,7 @@ Get the Keystore password (Used in the creation of Jetty connectors)
 
     String ks_password = cert_gen.getKsPassword();
 
-Set manually the configuration file.
+Set manually the configuration file path.
 
     cert_gen.setConfigFile("file.conf");
 
