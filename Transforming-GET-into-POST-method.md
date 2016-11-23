@@ -6,7 +6,7 @@ Two commonly used methods for a request-response between a client and server:
 For security reasons we have decided to use POST method instead of GET method, in login and subscribe function in the backend javascript code.    
 
 **Technical comparison between GET and POST**          
-when the method is GET, all form data is encoded into the URL, appended to the action URL as query string parameters.      
+When the method is GET, all form data is encoded into the URL, appended to the action URL as query string parameters.      
 With POST, form data appears within the message body of the HTTP request.   
 
 **Example:**        
