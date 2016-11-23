@@ -32,6 +32,6 @@ More detail on the certificate generation [[here|CertificateGenerator]].
 
 ##Choosing signing process
 You can choose between "self-sign" and "CA-sign" before launching the jetty server : 
-`String signe_type = "self-signed";` You just need to modify signe_type from the start method.
+`String signe_type = "self-signed";` You just need to modify `signe_type` from the start method.
 
 
