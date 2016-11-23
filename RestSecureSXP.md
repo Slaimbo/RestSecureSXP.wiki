@@ -1,3 +1,5 @@
 #Généralité
 Le but du projet RestSecureSXP est de séparrer la partie frontend et backend et ce de manière **sécurisé**.
-Pour cela nous avons utiliser la fonctionnalité de Jetty embedded server qui permet d'utiliser le protocole HTTPS (ssl). Ainsi, comme la partie client utilise du java script via Angular, c'est le navigateur qui s'occupe de la cryptographi coté client.
+Pour cela nous avons utiliser la fonctionnalité de Jetty embedded server qui permet d'utiliser le protocole HTTPS (ssl). Ainsi, comme la partie client utilise du java script via Angular, c'est le navigateur qui s'occupe de la cryptographie coté client.
+
+La principale diffuculté ont été le manque de connaissance dans les technologie que ca soit en java, cryptographie (RSA, HTTPS, certificats etc..) ou en Java Script. Beaucoup de temps à été nécessaire pour comprendre et implanter ces technologies. 
