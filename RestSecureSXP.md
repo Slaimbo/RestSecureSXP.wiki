@@ -11,3 +11,6 @@ Notre Product-backlog était :
 * Gérer la certification par un CA.
 * Modifier la phase de connexion de GET à POST
 
+Le dernier point ne fait pas entièrement partie de notre projet cependant c'est un grand manque de sécurité
+d'effectuer une phase de connexion client avec une requête GET, nous avons donc corrigé cela.
+Il faut également noté qu
