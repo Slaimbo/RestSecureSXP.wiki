@@ -50,7 +50,7 @@ Create the certificate and keys for it. Return the new certificate. If a certifi
 
     Certificate cert = cert_gen.CreateCertificate(type);
 
-Create a certificate chain with one certificate. Generate one before if CreateCertificate() has never been called.
+Create a certificate chain with one certificate. Generating one before if CreateCertificate() has never been called.
 
     Certificate[] cert_chain = cert_gen.CreateChainCertificate();
 
