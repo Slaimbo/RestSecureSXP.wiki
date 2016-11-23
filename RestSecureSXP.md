@@ -6,7 +6,7 @@ La principale difficulté a été le manque de connaissance dans les technologie
 
 Tout au long du projet nous avons utilisé la méthode scrum avec des durés de sprint d'une semaine.
 Notre Product-backlog était : 
-* Recherche sur la technologie Jetty (intégré) |
+* Recherche sur la technologie Jetty (intégré)
 * Mise en place du protocole HTTPS entre backend/frontend
 * Gérer la certification par un CA.
 * Modifier la phase de connection de GET à POST
