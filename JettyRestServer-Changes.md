@@ -17,8 +17,8 @@ More detail on the certificate generation [[here|CertificateGenerator]].
     //Create the certificate and keystore that will be used for
     //the HTTPS connection.
     this.cert_gen = X509V3Generator.getInstance("certConfig.conf");
-    this.cert_gen.CreateCertificate();
-    
+    this.cert_gen.CreateCertificate("self-signed");
+
     //if you need to print the certificate.
     //System.out.println("ici : " + this.cert_gen.CreateChainCertificate()[0] );
     this.cert_gen.StoreInKeystore("keystore.jks");
