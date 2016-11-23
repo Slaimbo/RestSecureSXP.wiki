@@ -1,5 +1,5 @@
 ##Summary
-This API (crypt.api.certificate.CertificateGenerator) is used to create certificate easly from a configuration file located in the working directory. There is a default configuration file created if no file is found :
+This API (crypt.api.certificate.CertificateGenerator) is used to create certificate easily from a configuration file located in the working directory. There is a default configuration file created if no file is found :
 
     # This configuration file contains values for the certificate
     # used by this application. The certificate will be stored in
@@ -20,10 +20,11 @@ Here is an exemple of use :
     //Create an instance which will use the given configuration file.
     CertificateGEnerator cert_gen = X509V3Generator.getInstance("certConfig.conf")
 
-    //Create a new certificate with new keypair.
-    cert_gen.CreateCertificate();
+    //Create a new self-signed certificate with new keypair and return it.
+    cert_gen.CreateCertificate("self-signed");
 
     //Store the new certificate in the given keystore file.
+    //(It will use password from the configuration file.)
     cert_gen.StoreInKeystore("keystore.jks");
 
 ### Different Usefull Methods
@@ -37,11 +38,11 @@ Get the Keystore password (Used in the creation of Jetty connectors)
 
     String ks_password = cert_gen.getKsPassword();
 
-Set manualy the configuration file.
+Set manually the configuration file.
 
     cert_gen.setConfigFile("file.conf");
 
-Initalization of data from file (must be used befor any creation).
+Initialization of data from file (must be used before any creation).
 
     cert_gen.initDatas();
 
@@ -53,7 +54,7 @@ Create a certificate chain with one certificate. Generate one before if CreateCe
 
     Certificate[] cert_chain = cert_gen.CreateChainCertificate();
 
-Store the created certificate in the specified file (keystore).
+Store the created certificate in the specified file (keystore.jks by default).
 
     cert_gen.StoreInKeystore("keystore.jsk");
     
