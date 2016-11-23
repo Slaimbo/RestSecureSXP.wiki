@@ -20,5 +20,7 @@ Le dernier point ne fait pas entièrement partie de notre projet cependant c'est
 d'effectuer une phase de connexion client avec une requête GET, nous avons donc corrigé cela.
 
 Les sprints back logs : 
-
-
+* [Sprint 1](https://docs.google.com/document/d/1IjKcwQEzR9y-grS_u4LviYSm5W6KGL7KYUiDCYDWumo/edit?usp=sharing)
+* [Sprint 2](https://docs.google.com/document/d/1OJ3Tx0aMDQN24ybe-4y2gcy51bZbilmwdL3hKSLVm-g/edit?usp=sharing)
+* [Sprint 3](https://docs.google.com/document/d/1-ouCz0Y-rdZhYGsGWTzBDgyW-Zruk6g2zfvRC7iIkj4/edit?usp=sharing)
+* [Sprint 4](https://docs.google.com/document/d/1szG9uzF_jh69l4pE_GLRRd3fAG-WZfB2gShnHf7l1Lg/edit?usp=sharing)
