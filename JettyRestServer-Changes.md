@@ -4,8 +4,8 @@ In order to make the communication between the frontend and the backend secure w
 ##New Method
 
 A new method was created in order to handle easly the differents connector for the jetty serveur.
-The given protocol can be "https" or "http"to use secure or not secure communication.                                   
-`public void createAndSetConnector(int port, String protocol`
+The given protocol can be "https", "http"to use secure, unsecure communication or both.                                   
+`public void createAndSetConnector(int port, String protocol)`
 
 ##Implemented Usage
 This is code can be found in rest.impl.JettyRestServer. It's the "start" method.
