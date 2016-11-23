@@ -46,7 +46,7 @@ Initialization of data from file (must be used before any creation).
 
     cert_gen.initDatas();
 
-Create the certificate and keys for it. Return the new certificate. If a certificate has already been created, it will return it but not create a new one. Replace type by the wanted singing processus among "self-signed" or "CA-signed" which will self sign or CA sign the certificate.
+Create the certificate and keys for it. Return the new certificate. If a certificate has already been created, it will return it but not create a new one. Replace type by the wanted singing process among "self-signed" or "CA-signed" which will self sign or CA sign the certificate.
 
     Certificate cert = cert_gen.CreateCertificate(type);
 
