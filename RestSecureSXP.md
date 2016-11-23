@@ -4,6 +4,8 @@ Pour cela nous avons utiliser la fonctionnalité de Jetty embedded server qui pe
 
 La création des certificats de manière auto-signé et faite cependant la signature par un tiers pose encore quelques problèmes (Choix de let's encrypt comme CA) même si toute la procédure sensé fonctionner est implémenté.
 
+Un bug a été trouvé et signalé sur le git : l'adresse "HOME" est codé en dure sur la parti client. Elle ne s'adapte donc pas à l'adresse entré par l'utilisateur. Nous n'avons pas corrigé ce bug par manque de temps.
+
 #Déroulement du projet
 La principale difficulté a été le manque de connaissance dans les technologies que ça soit en java, cryptographie (RSA, HTTPS, certificats etc..) ou en Java Script. Beaucoup de temps à été nécessaire pour comprendre et implanter ces technologies.
 
