@@ -9,5 +9,5 @@ Notre Product-backlog était :
 * Recherche sur la technologie Jetty (intégré)
 * Mise en place du protocole HTTPS entre backend/frontend
 * Gérer la certification par un CA.
-* Modifier la phase de connection de GET à POST
+* Modifier la phase de connexion de GET à POST
 
