@@ -11,6 +11,7 @@ Pour que le client puisse se connecter au serveur, il faut modifier une variable
 Pour lancer le serveur, il faut exécuter gradle run dans la racine du projet.
 Une fois le serveur lancer, il faut lancer google-chrome --disable-web-security --user-data-dir src/main/js/html/index.html pour lancer le client.
 Avant d'utiliser le client, il faut ouvrir un nouvel onglet et se connecter au serveur afin d'accepter le certificat car celui ci est auto signé (exemple : https://localhost:8081).
+Dans l'onglet login de l'application, il faut spécifier l'url du serveur dans le premier champ (exemple : https://localhost:8081)
 
 #Déroulement du projet
 La principale difficulté a été le manque de connaissance dans les technologies que ça soit en java, cryptographie (RSA, HTTPS, certificats etc..) ou en Java Script. Beaucoup de temps à été nécessaire pour comprendre et implémenter ces technologies.
