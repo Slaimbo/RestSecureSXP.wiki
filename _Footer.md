@@ -1,4 +1,4 @@
-Concact & Author: 
+Contact & Author: 
 
 Boudemrine Antoine     (boudermine.a@outlook.fr)  
 Pelletier Sebastien    (sebastien.pelletier8@orange.fr)  
