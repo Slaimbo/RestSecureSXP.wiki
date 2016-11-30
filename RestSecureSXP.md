@@ -7,8 +7,12 @@ La création des certificats de manière auto-signé est faite, cependant la sig
 Un bug a été trouvé et signalé sur le git : l'adresse "HOME" est codé en dure sur la parti client. Elle ne s'adapte donc pas à l'adresse entré par l'utilisateur. Nous n'avons pas corrigé ce bug par manque de temps.
 
 #Installation
-Pour que le client puisse se connecter au serveur, il faut modifier une variable pour lui indiquer l'url du serveur. La variable se nomme RESTAPISERVER et se trouve dans ./src/main/js/modules/app.js (exemple : RESTAPISERVER = 'https://localhost:8081';)
+Pour que le client puisse se connecter au serveur, il faut modifier une variable pour lui indiquer l'url du serveur. 
+
+La variable se nomme RESTAPISERVER et se trouve dans ./src/main/js/modules/app.js (exemple : RESTAPISERVER = 'https://localhost:8081';)
+
 Pour lancer le serveur, il faut exécuter gradle run dans la racine du projet.
+
 Une fois le serveur lancer, il faut lancer google-chrome --disable-web-security --user-data-dir src/main/js/html/index.html pour lancer le client.
 Avant d'utiliser le client, il faut ouvrir un nouvel onglet et se connecter au serveur afin d'accepter le certificat car celui ci est auto signé (exemple : https://localhost:8081).
 Dans l'onglet login de l'application, il faut spécifier l'url du serveur dans le premier champ (exemple : https://localhost:8081)
