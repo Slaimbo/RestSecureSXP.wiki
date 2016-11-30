@@ -1,15 +1,15 @@
 #Généralité
 Le but du projet RestSecureSXP est de séparer la partie frontend et backend et ce de manière **sécurisé**.
-Pour cela nous avons utiliser la fonctionnalité de Jetty embedded server qui permet d'utiliser le protocole HTTPS (ssl). Ainsi, comme la partie client utilise du java script via Angular, c'est le navigateur qui s'occupe de la cryptographie coté client.
+Pour cela nous avons utilisé la fonctionnalité de Jetty embedded server qui permet d'utiliser le protocole HTTPS (ssl). Ainsi, comme la partie client utilise du java script via Angular, c'est le navigateur qui s'occupe de la cryptographie coté client.
 
-La création des certificats de manière auto-signé et faite cependant la signature par un tiers pose encore quelques problèmes (Choix de let's encrypt comme CA) même si toute la procédure sensé fonctionner est implémenté.
+La création des certificats de manière auto-signé est faite, cependant la signature par un tiers pose encore quelques problèmes (Choix de let's encrypt comme CA) même si toute la procédure sensé fonctionner est implémenté.
 
 Un bug a été trouvé et signalé sur le git : l'adresse "HOME" est codé en dure sur la parti client. Elle ne s'adapte donc pas à l'adresse entré par l'utilisateur. Nous n'avons pas corrigé ce bug par manque de temps.
 
 #Déroulement du projet
-La principale difficulté a été le manque de connaissance dans les technologies que ça soit en java, cryptographie (RSA, HTTPS, certificats etc..) ou en Java Script. Beaucoup de temps à été nécessaire pour comprendre et implanter ces technologies.
+La principale difficulté a été le manque de connaissance dans les technologies que ça soit en java, cryptographie (RSA, HTTPS, certificats etc..) ou en Java Script. Beaucoup de temps à été nécessaire pour comprendre et implémenter ces technologies.
 
-Tout au long du projet nous avons utilisé la méthode scrum avec des durés de sprint d'une semaine.
+Tout au long du projet nous avons utilisé la méthode scrum avec des durées de sprint d'une semaine.
 Notre Product-backlog était : 
 * Recherche sur la technologie Jetty (intégré)
 * Mise en place du protocole HTTPS entre backend/frontend
