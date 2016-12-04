@@ -58,3 +58,10 @@ Store the created certificate in the specified file (keystore.jks by default).
 
     cert_gen.StoreInKeystore("keystore.jsk");
     
+
+### What's keystore?  
+
+
+A keystore is a file where we save pair key and certificate with a password defined in the config file.  
+We need this file to create https connector.  
+When a browser connecting on server, we give him the auto-signed certificate.  
